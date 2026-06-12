@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build output
+dist
+build
+
+# Local environment and secrets
+.env
+.env*.local
+.git
+.gitignore
+.dockerignore
+README.md
+PRODUCT.md
+
+# Editor and system files
+.vscode
+.idea
+.DS_Store
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
